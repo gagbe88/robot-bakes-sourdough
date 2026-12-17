@@ -360,7 +360,10 @@ def draw_robot(canvas):
         stroke_curve(canvas, brow, 8, INK)
         ellipse(canvas, 512 + side * 116, 358, 29, 17, BLUSH, 0.45)
 
-    stroke_curve(canvas, bezier((452, 360), (512, 416), (572, 360)), 10, INK)
+    # A wide open grin, so the pride reads even at thumbnail size.
+    ellipse(canvas, 512, 386, 56, 38, EYE)
+    ellipse(canvas, 512, 366, 62, 26, HEAD)
+    ellipse(canvas, 512, 408, 24, 11, (228, 126, 116), 0.9)
 
     # Flour dusted over the head, hat and shoulders.
     for cx, cy, r, a in ((390, 252, 34, 0.6), (436, 228, 24, 0.55), (630, 296, 30, 0.6),
